@@ -1,0 +1,13 @@
+__pycache__/
+*.pkl
+*.joblib
+*.cbm
+.venv/
+.DS_Store
+
+# Build / packaging
+*.egg-info/
+
+# Generated ML artifacts
+catboost_info/
+data/processed/*.csv
